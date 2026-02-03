@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VenueVista</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        :root {
+            --dark: #3E362E;
+            --primary: #865D36;
+            --hero: #93785B;
+            --card: #AC8968;
+            --light: #A69080;
+        }
+
+        body {
+            background: var(--light);
+            color: #fff;
+        }
+
+        /* Navbar Area */
+
+        #navbar {
+            background-color: var(--dark);
+        }
+
+        .navbar .nav-link,
+        .navbar-brand {
+            color: #fff;
+        }
+
+        .navbar .nav-link:hover {
+            color: #000;
+        }
+
+        .active {
+            color: #fff;
+            outline: var(--light);
+        }
+
+        .btn-call {
+            border: 1px solid #fff;
+            color: #fff;
+        }
+
+        .btn-call:hover {
+            background: #fff;
+            color: var(--dark);
+        }
+
+        .btn-main {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .btn-main:hover {
+            background: #734b2c;
+            color: #fff;
+        }
+
+        .navbar-toggler {
+            border-color: #ECDFD2;
+        }
+
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(236,223,210,1)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+        }
+
+
+
+
+        /* Footer  */
+
+        hr {
+            border: 3px solid rgb(218, 218, 218);
+        }
+
+        .footer {
+            background-color: var(--dark);
+        }
+
+        .footer ul li a {
+            text-decoration: none;
+        }
+
+        .footer ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .footer h5:hover {
+            color: var(--hero);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar Area -->
+
+    <nav class="navbar navbar-expand-lg" id="navbar">
+        <div class="container">
+
+            <a class="navbar-brand text-light fw-bold" href="">VenueVista</a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" title="#" data-bs-toggle="collapse" data-bs-target="#Navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible Content -->
+            <div class="collapse navbar-collapse" id="Navbar">
+
+                <ul class="navbar-nav mx-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Venues.html">Venues</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Deals.html">Deals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contacts.html">Contacts</a></li>
+                </ul>
+
+                <div class="d-flex gap-2">
+                    <button class="btn btn-call rounded-pill">Call Now</button>
+                    <button class="btn btn-main rounded-pill">List your business</button>
+                    <button class="btn btn-light rounded-pill" aria-label="Open for Signup and Signin">
+                        <i class="fa-solid fa-bars"></i>
+                        <i class="fa-regular fa-circle-user"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+<h1>deals</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Footer Area Design -->
+
+
+    <footer class="footer text-white py-5">
+        <div class="container">
+            <div class="footer row justify-content-center  text-center text-md-start">
+
+                <!-- About section -->
+                <div class="col-md-6 col-12 p-5 pt-0">
+                    <h4>About Us</h4>
+                    <p>We are a centralized online platform that helps users discover the best restaurants and
+                        venues.
+                        Our system allows users to explore, compare, and select services easily. We focus on
+                        transparency, usability, and performance. Our goal is to make decision-making faster and
+                        smarter.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2 col-sm-3 col-12 mb-3">
+                    <h4>Company</h4>
+                    <ul class="list-unstyled lh-lg">
+                        <li><a href="#" class="text-white">Home</a></li>
+                        <li><a href="#" class="text-white">Contact Us</a></li>
+                        <li><a href="#" class="text-white">Press & Coverage</a></li>
+                        <li><a href="#" class="text-white">Vendors</a></li>
+                        <li><a href="#" class="text-white">Clients Reviews</a></li>
+                        <li><a href="#" class="text-white">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-md-2 col-sm-3 col-12 mb-3">
+                    <h4>Services</h4>
+                    <ul class="list-unstyled lh-lg">
+                        <li><a href="#" class="text-white me-2">Photographers</a></li>
+                        <li><a href="#" class="text-white me-2">Bridal Makeup</a></li>
+                        <li><a href="#" class="text-white">Wedding Venues</a></li>
+                        <li><a href="#" class="text-white">Decorations</a></li>
+                        <li><a href="#" class="text-white">Home Delivery</a></li>
+                        <li><a href="#" class="text-white">Online Ordering</a></li>
+                        <li><a href="#" class="text-white">Catering Services</a></li>
+                        <li><a href="#" class="text-white">Reserve Services</a></li>
+                    </ul>
+
+
+
+                </div>
+
+
+                <div class="col-md-2 col-sm-3 col-12 mb-3">
+                    <h4>Legal</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white me-2">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-white me-2">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-4 text-center">
+                <hr class="border border-1">
+                <p>&copy; VenusVista 2026. All Rights Reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    
+    <script src="js/bootstrap.bundle.js"></script>
+
+    <!-- Bootstrap JS bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
